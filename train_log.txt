@@ -1,0 +1,43 @@
+The system cannot find the path specified.
+Processor (CPU)             Intel64 Family 6 Model 186 Stepping 2, Genuine...
+Memory (RAM)                                                          unknown
+Graphics processor (GPU)                none used (not used by this notebook)
+Operating system                                                   Windows 11
+Python                                                                3.12.10
+Libraries                   sklearn 1.9.1, imblearn 0.14.2, xgboost 3.4.1,...
+Loaded C:\CST9L\churn_project\data\cell2celltrain.csv: 51,047 rows × 58 columns
+Churn
+No     36336
+Yes    14711
+Churn rate: 28.82%
+Rows used: 51,047   churners: 14,711 (28.82%)
+51 numeric/binary predictors, 5 categorical predictors: ['ServiceArea', 'Homeownership', 'CreditRating', 'PrizmCode', 'Occupation']
+"Unknown" converted to missing: {'Homeownership': 17060, 'HandsetPrice': 28982, 'MaritalStatus': 19700}
+Zeros converted to missing: {'AgeHH1': 13917, 'AgeHH2': 26087}
+
+Share missing (top 10):
+HandsetPrice             0.5678
+AgeHH2                   0.5288
+MaritalStatus            0.3859
+Homeownership            0.3342
+AgeHH1                   0.2904
+PercChangeMinutes        0.0072
+PercChangeRevenues       0.0072
+MonthlyRevenue           0.0031
+DirectorAssistedCalls    0.0031
+TotalRecurringCharge     0.0031
+S1 learner DT    done in 0.2 min
+S1 learner RF    done in 0.2 min
+S1 learner KNN   done in 0.1 min
+S1 learner SVC   done in 1.0 min
+S1 learner XGB   done in 0.1 min
+S1 learner LGBM  done in 0.1 min
+S1 learner CAT   done in 6.0 min
+B1 learner DT    done in 0.1 min
+B1 learner RF    done in 0.1 min
+B1 learner KNN   done in 0.0 min
+B1 learner SVC   done in 0.3 min
+B1 learner XGB   done in 0.0 min
+Saved C:\CST9L\churn_project\app\model\final_model.joblib after 8.2 min
+Meta-learner weights: {'DT': 0.028, 'RF': 0.654, 'KNN': -0.031, 'SVC': -0.074, 'XGB': 0.302, 'LGBM': 1.789, 'CAT': 2.658}
+exit 0
